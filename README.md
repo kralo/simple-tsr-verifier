@@ -1,5 +1,8 @@
 # Standalone RFC 3161 Time-Stamp Protocol (TSP) Response Verifier
 
+## Download
+   see releases
+   
 ## Usage
 see ```--help```, most common probably
 ```
